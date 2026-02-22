@@ -13,5 +13,19 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cryswerton/nodejs-server-examples.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cryswerton/nodejs-server-examples/issues"
+  },
+  "homepage": "https://github.com/cryswerton/nodejs-server-examples#readme",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
   }
 }
